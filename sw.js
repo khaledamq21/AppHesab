@@ -3,7 +3,7 @@
    immediately and refreshed in the background (stale-while-revalidate), so a
    new version is picked up on the next launch. Bump VERSION on every release. */
 'use strict';
-const VERSION = 'daftar-v17';
+const VERSION = 'daftar-v18';
 const SHELL = [
   './',
   './index.html',
